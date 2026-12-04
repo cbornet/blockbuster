@@ -11,15 +11,15 @@ on:
 jobs:
   build:
     name: Unit Tests - Python ${{ matrix.python-version }} - ${{ matrix.os }}
-    runs-on: ${{ matrix.os }}-latest
+    runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
         python-version: ['3.8', '3.9', '3.10', '3.11', '3.12', '3.13', '3.14', '3.15']
         os:
-          - macos
-          - ubuntu
-          - windows
+          - macos-latest
+          - ubuntu-24.04
+          - windows-latest
     steps:
       - uses: actions/checkout@v7
         with:

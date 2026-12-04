@@ -95,7 +95,7 @@ wheels = [
 
 [[package]]
 name = "blockbuster"
-version = "1.6.0"
+version = "1.6.1"
 source = { editable = "." }
 dependencies = [
     { name = "forbiddenfruit", marker = "implementation_name == 'cpython'" },
@@ -124,7 +124,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "forbiddenfruit", marker = "implementation_name == 'cpython'", specifier = ">=0.1.4" }]
+requires-dist = [{ name = "forbiddenfruit", marker = "implementation_name == 'cpython'", specifier = ">=0.1.5" }]
 
 [package.metadata.requires-dev]
 dev = [
@@ -634,9 +634,12 @@ wheels = [
 
 [[package]]
 name = "forbiddenfruit"
-version = "0.1.4"
+version = "0.1.5"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e6/79/d4f20e91327c98096d605646bdc6a5ffedae820f38d378d3515c42ec5e60/forbiddenfruit-0.1.4.tar.gz", hash = "sha256:e3f7e66561a29ae129aac139a85d610dbf3dd896128187ed5454b6421f624253", size = 43756, upload-time = "2021-01-16T21:03:35.401Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d6/bf/b946c2a96f5bb6a0edac226d0fc5392cbff5cda5e2c3f4a813fd5dad0b0c/forbiddenfruit-0.1.5.tar.gz", hash = "sha256:786de92f86b9bcb028286ac96911740f6bf2bbe8f4604c8a3ee1ad6b362d4df9", size = 25483, upload-time = "2026-11-25T22:37:27.01Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/80/f7/741e4f38224cb2b447c61e6b477e7129d3a6ea13659fddeb821f147cf7d5/forbiddenfruit-0.1.5-py3-none-any.whl", hash = "sha256:73719ed4fcd44e461a1244b50e8b29c1de5ef873751c78243c8cb693e7c37fcb", size = 22617, upload-time = "2026-11-25T22:37:25.937Z" },
+]
 
 [[package]]
 name = "idna"

@@ -377,9 +377,7 @@ def _get_os_wrapped_functions(
         excluded_modules=excluded_modules,
     )
 
-    if platform.python_implementation() != "CPython" or (
-        (3, 9) <= sys.version_info < (3, 15)
-    ):
+    if platform.python_implementation() != "CPython" or sys.version_info >= (3, 9):
         with os.scandir() as scandir_it:
             functions["os.scandir"] = BlockBusterFunction(
                 type(scandir_it),

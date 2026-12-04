@@ -475,7 +475,7 @@ async def test_os_listdir() -> None:
 
 async def test_os_scandir() -> None:
     with os.scandir(tempfile.tempdir) as files:
-        if (3, 9) <= sys.version_info < (3, 15):
+        if sys.version_info >= (3, 9):
             with pytest.raises(
                 BlockingError, match=r"Blocking call to ScandirIterator.__next__"
             ):
